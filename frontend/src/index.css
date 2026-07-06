@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased h-full w-full m-0 p-0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  html {
+    @apply h-full;
+  }
+  #root {
+    @apply h-full w-full;
+  }
+}
