@@ -212,15 +212,4 @@ npm run dev
 
 ---
 
-## 👤 Author
 
-**Internship Project — B.Tech / Industrial ML**
-Domain: Predictive Maintenance · Industrial IoT · Power Systems
-Supervisor: [Your Supervisor Name]
-Organization: [Your Company / College Name]
-
----
-
-## 📄 License
-
-This project is for academic and internship purposes.
